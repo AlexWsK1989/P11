@@ -3,7 +3,6 @@ import java.sql.SQLOutput;
 public class Main {
     public static void main(String[] args) {
 
-
         System.out.println("Задача №1");
 
 
@@ -62,20 +61,21 @@ public class Main {
         }
 
         System.out.println(day + " дней ");
-        budget=500;
+        budget = 500;
+
         for (day = 1; ; day++) {
             if (day % 5 == 0) {
                 continue;
 
             }
-            budget-=100;
+            budget -= 100;
             if (budget < 100) {
                 break;
             }
 
 
         }
-System.out.println(day);
+        System.out.println(day);
 
         System.out.println("Задача №4");
         int month = 0;
@@ -114,11 +114,11 @@ System.out.println(day);
             }
         }
         System.out.println("Время зарядки составило " + minute + " мин ");
-
-
     }
-
 }
+
+
+
 
 
 
