@@ -97,25 +97,27 @@ public class Main {
         int overheats = 0;
         while (charge < 100 && overheats <= 3) {
             minute++;
-            charge = charge + 2;
             if (minute % 10 == 0) {
                 overheats++;
-
-                System.out.println(overheats);
-                System.out.println(" Заряд " + charge + " % ");
                 if (overheats == 3) {
+                    System.out.println("Зарядка прекращена. Текущий заряд: " + charge + "%");
+                    System.out.println("Время зарядки составило " + minute + " минут");
                     break;
                 }
                 continue;
             }
-            System.out.println(" Текущий заряд " + charge + " % ");
+            charge += 2;
         }
     }
 
-
-
-
 }
+
+
+
+
+
+
+
 
 
 
